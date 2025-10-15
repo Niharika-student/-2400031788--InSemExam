@@ -1,0 +1,26 @@
+.sortable-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.sortable-table th, .sortable-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.sortable-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.sortable-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.sortable-table th {
+  background-color: #4CAF50;
+  color: white;
+  text-align: left;
+}
